@@ -3,7 +3,7 @@
 
 package:
   name: r-ipmisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d3b3589fcb9eb977510da1d3fea58781f11f48312abbb26f386387296e09c8b6
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
